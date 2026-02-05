@@ -5,13 +5,18 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-    background-color: #cacaca;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: rgba(250, 250, 250, 1);
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
     padding: 20px;
+}
+
+h3 {
+    font-size: 22px;
+    line-height: 28px;
 }
 
 .cards-container {
@@ -24,24 +29,36 @@ body {
 }
 
 .card {
-    background-color: #c4d6dd;
-    border-radius: 12px;
-    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    min-height: 380px;
+    background-color: rgb(237, 236, 233);
+    border-radius: 4px;
+    padding: 16px;
     width: 320px;
     flex-shrink: 0;
 }
 
+.card-header {
+    flex: 1;
+}
+
 .card-title {
-    font-size: 32px;
-    font-weight: 600;
-    color: #333;
+    font-weight: 400;
+    color: rgba(51, 51, 51, 1);
     margin-bottom: 8px;
 }
 
 .card-price {
     font-size: 20px;
-    color: #666;
-    margin-bottom: 24px;
+    color: rgba(102, 102, 102, 0.5);
+    display: inline-flex;
+    align-items: baseline;
+}   
+
+.card-price-per-month {
+    font-size: 16px;
+    color: rgba(102, 102, 102, 0.5);
 }
 
 .card-content {
@@ -50,8 +67,8 @@ body {
 
 .includes-text {
     font-size: 16px;
-    color: #333;
-    margin-bottom: 16px;
+    color: rgba(102, 102, 102, 0.5);
+    margin: 16px 0px;
 }
 
 .features-list {
@@ -62,35 +79,36 @@ body {
 .features-list li {
     display: flex;
     align-items: center;
-    margin-bottom: 12px;
-    font-size: 15px;
-    color: #333;
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: rgba(51, 51, 51, 1);
 }
 
 .checkmark {
-    color: #4a4a4a;
-    font-size: 18px;
+    color: rgba(74, 74, 74, 1);
+    font-size: 14px;
     margin-right: 12px;
     font-weight: bold;
 }
 
 .download-button {
+    margin-top: auto;
     width: fit-content;
-    background-color: #e6e5e0;
+    background-color: rgba(247, 247, 247, 1);
     border: none;
     border-radius: 999px;
     padding: 14px 24px;
     font-size: 16px;
     font-weight: 500;
-    color: #333;
+    color: rgba(51, 51, 51, 1);
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
 
 .download-button:hover {
-    background-color: #D8D6CE;
+    background-color: rgba(216, 214, 206, 1);
 }
 
 .download-button:active {
-    background-color: #D8D6CE;
+    background-color: rgba(216, 214, 206, 1);
 }
